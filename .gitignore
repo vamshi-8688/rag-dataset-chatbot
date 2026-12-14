@@ -1,20 +1,10 @@
-# Environment
 .env
-.env.*
-!.env.example
 .venv/
 venv/
-env/
-
-# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# IDE
-.vscode/
-.idea/
-
-# Generated vector database
+.streamlit/
 vector_db/*
 !vector_db/.gitkeep
+.DS_Store

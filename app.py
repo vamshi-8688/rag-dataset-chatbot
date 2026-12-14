@@ -2,8 +2,11 @@ import os
 from pathlib import Path
 import streamlit as st
 from dotenv import load_dotenv
-from src.chatbot import RAGChatbot
-
+try:
+    from src.chatbot import RAGChatbot
+except Exception as e:
+    st.error(f"IMPORT ERROR: {type(e).__name__}: {e}")
+    st.stop()
 load_dotenv()
 
 st.set_page_config(
